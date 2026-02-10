@@ -5,9 +5,32 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+    background-image: url('assets/sky.jpg');
+    color: #ebdb00;
+
+;
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.luke-text {
+    max-width: 100%;
+    font-size: 32pt;
+}
+
+.luke-photo {
+    float: left;
+    width: 300px;          /* подгони под себя */
+    margin: 0 16px 12px 0; /* отступы: справа и снизу, чтобы текст не прилипал */
+}
+
+.head {
+    text-align: center;
+    font-size: 48pt;
+    margin-bottom: 15px;
+}
+
+
