@@ -1,9 +1,9 @@
 const Friend = ({friend, pos}) => {
     let styles = "col-sm-4 p-1";
-    if (pos === 9) {
+    if (pos === 8) {
         styles += " rounded-bottom-right";
     }
-    if (pos === 7) {
+    if (pos === 6) {
         styles += " rounded-bottom-left";
     }
     return (
