@@ -21,8 +21,8 @@ const OpeningCrawl = () => {
             <p className="far-galaxy">
                 <span className={`spinner-border spinner-border-sm`}></span>
                 <span className={`spinner-grow spinner-border-sm`}>Loading...</span>
-
             </p>
+
         )
     }
 
